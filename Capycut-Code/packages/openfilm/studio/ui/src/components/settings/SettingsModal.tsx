@@ -38,7 +38,7 @@ const navNow = (): Array<{ group: 'settings' | 'help'; sections: SettingsSection
 
 /** where CapyCut lives, linked at the foot of the nav */
 const LINKS = [
-  { label: 'settings.links.github', href: 'https://github.com/openfilm/openfilm' },
+  { label: 'settings.links.github', href: 'https://github.com/Flowthread/CapyCutt' },
   { label: 'settings.links.examples', href: 'https://github.com/openfilm/examples' },
 ];
 

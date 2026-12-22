@@ -27,7 +27,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
-    if: github.repository == 'openfilm/openfilm'
+    if: github.repository == 'Flowthread/CapyCutt'
     runs-on: ubuntu-latest
     environment: desktop-release
     outputs:

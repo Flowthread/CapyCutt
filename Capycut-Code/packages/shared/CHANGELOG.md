@@ -14,9 +14,9 @@
 
 ### Patch Changes
 
-- [#390](https://github.com/openfilm/openfilm/pull/390) Thanks [@yunloong-Y](https://github.com/yunloong-Y)! - Desktop: a link written with backslashes does not leave the site
+- [#390](https://github.com/Flowthread/CapyCutt/pull/390) - Desktop: a link written with backslashes does not leave the site
 
-- [#391](https://github.com/openfilm/openfilm/pull/391) Thanks [@yunloong-Y](https://github.com/yunloong-Y)! - Desktop: a clipped transcript line does not lose half a character
+- [#391](https://github.com/Flowthread/CapyCutt/pull/391) - Desktop: a clipped transcript line does not lose half a character
 
 ## 0.3.0
 

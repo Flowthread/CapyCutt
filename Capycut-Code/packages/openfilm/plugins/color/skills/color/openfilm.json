@@ -1,5 +1,5 @@
 {
-  "repository": "https://github.com/openfilm/openfilm/tree/main/packages/openfilm/plugins/color/skills/color",
+  "repository": "https://github.com/Flowthread/CapyCutt/tree/main/packages/openfilm/plugins/color/skills/color",
   "order": 7,
   "icon": "palette",
   "requires": [

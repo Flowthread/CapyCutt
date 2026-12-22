@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions
-    url: https://github.com/openfilm/openfilm/discussions
+    url: https://github.com/Flowthread/CapyCutt/discussions
     about: Ask and share in Discussions.
   - name: Security vulnerabilities
     url: mailto:nahhitsreal@gmail.com

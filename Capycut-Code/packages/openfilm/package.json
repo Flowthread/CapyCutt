@@ -6,11 +6,11 @@
   "homepage": "https://openfilm.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/openfilm/openfilm.git",
+    "url": "git+https://github.com/Flowthread/CapyCutt.git",
     "directory": "packages/openfilm"
   },
   "bugs": {
-    "url": "https://github.com/openfilm/openfilm/issues"
+    "url": "https://github.com/Flowthread/CapyCutt/issues"
   },
   "keywords": [
     "video",

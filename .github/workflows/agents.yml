@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   check:
-    if: github.repository == 'openfilm/openfilm'
+    if: github.repository == 'Flowthread/CapyCutt'
     strategy:
       fail-fast: false
       matrix:

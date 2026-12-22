@@ -8,4 +8,4 @@ import { buildPromptDisplay, type Turn } from '@openfilm/shared';
 import { scanMarkdownBlocks } from '@openfilm/shared/markdown';
 ```
 
-Part of [CapyCut](https://github.com/openfilm/openfilm). MIT licensed.
+Part of [CapyCut](https://github.com/Flowthread/CapyCutt). MIT licensed.

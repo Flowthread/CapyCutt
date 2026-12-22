@@ -6,8 +6,8 @@ name: release
 #
 # Set up once, by a maintainer:
 #   - npmjs.com: the package `openfilm` → Settings → Trusted publishing → GitHub Actions:
-#     openfilm / openfilm, workflow release.yml, no environment, publish allowed (or, npm 11.15+:
-#     `npm trust github openfilm --file release.yml --repo openfilm/openfilm --allow-publish`). Then Settings → Publishing access:
+#     Flowthread / CapyCutt, workflow release.yml, no environment, publish allowed (or, npm 11.15+:
+#     `npm trust github openfilm --file release.yml --repo Flowthread/CapyCutt --allow-publish`). Then Settings → Publishing access:
 #     "Require two-factor authentication and disallow tokens".
 #   - GitHub: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
 # A pull request this workflow's token opens or updates starts no workflow (GitHub's rule), and main takes a pull
@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   release:
-    if: github.repository == 'openfilm/openfilm'
+    if: github.repository == 'Flowthread/CapyCutt'
     runs-on: ubuntu-latest
     permissions:
       contents: write       # the version branch, the packages' tags and GitHub releases

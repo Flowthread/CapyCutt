@@ -10,7 +10,7 @@
 
 <p align="center">
   <em>A film is a folder. A shot is a web page. Your coding agent is the editor.</em><br>
-  <em>Built for <strong>Teens Hack Houston 2026</strong> — "a more efficient way to live."</em>
+  <em>Built for <strong>LARPATHON</strong> — "The More You LARP, The Less You LARP."</em>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
   <a href="#install"><img alt="Install" src="https://img.shields.io/badge/Get%20started-npx%20skills%20add-111827?style=flat-square"></a>
   <a href="Capycut-Code/docs/RESEARCH.md"><img alt="Docs" src="https://img.shields.io/badge/docs-RESEARCH.md-6B7280?style=flat-square"></a>
   <a href="#contributing"><img alt="Issues" src="https://img.shields.io/badge/issues-welcome-6B7280?style=flat-square"></a>
-  <a href="https://github.com/Flowthread/CapyCut"><img alt="Stars" src="https://img.shields.io/github/stars/Flowthread/CapyCut?style=flat-square&color=6B7280"></a>
+  <a href="https://github.com/Flowthread/CapyCutt"><img alt="Stars" src="https://img.shields.io/github/stars/Flowthread/CapyCutt?style=flat-square&color=6B7280"></a>
 </p>
 
 <p align="center">
@@ -243,7 +243,7 @@ releases yet** — build from source.</sub>
 Needs **Node 22.2+** and **ffmpeg**.
 
 ```bash
-npx skills add openfilm/openfilm
+npx skills add Flowthread/CapyCutt
 ```
 
 Then just ask for a film:
@@ -341,12 +341,20 @@ finished film as an example.
 
 ---
 
-## Hackathon: Teens Hack Houston 2026
+## Hackathon: LARPATHON
 
 <details open>
-<summary><b>Theme fit, rubric mapping and the 6-minute pitch</b></summary>
+<summary><b>Schedule, theme fit, rubric mapping and the 6-minute pitch</b></summary>
 
 <br>
+
+### Schedule
+
+| Period | Begins | Ends |
+|---|---|---|
+| Submissions | December 22, 11:15 AM GMT+5 | December 22, 5:30 PM GMT+5 |
+| Judging | December 23, 8:30 AM GMT+5 | December 28, 4:30 PM GMT+5 |
+| Winners announced | December 29, 11:30 AM GMT+5 | — |
 
 **Theme: "A more efficient way to live"** — confirmed by organiser Steven Xu. It asks for something
 that saves time, reduces friction, or eliminates frustration in everyday life. Not an enterprise
@@ -391,7 +399,7 @@ tool.
 
 ## Contributing
 
-Report bugs in [Issues](https://github.com/Flowthread/CapyCut/issues) with the report from
+Report bugs in [Issues](https://github.com/Flowthread/CapyCutt/issues) with the report from
 Settings → Developer → Copy report. Security issues: **nahhitsreal@gmail.com**.
 
 ```bash
