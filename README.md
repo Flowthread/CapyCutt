@@ -1,3 +1,4 @@
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Capycut-Code/docs/logo-dark.svg">
@@ -10,19 +11,18 @@
 
 <p align="center">
   <em>A film is a folder. A shot is a web page. Your coding agent is the editor.</em><br>
-  <em>Built for <strong>LARPATHON</strong> — "The More You LARP, The Less You LARP."</em>
+  <em>Built for <strong>LARPATHON 2026</strong> — "The More You LARP, The Less You LARP."</em>
 </p>
 
 <p align="center">
   <a href="#install"><img alt="Node" src="https://img.shields.io/badge/node-%E2%89%A522.2-339933?style=for-the-badge&logo=node.js&logoColor=white"></a>
   <a href="#how-it-works"><img alt="Films as code" src="https://img.shields.io/badge/films-as%20code-7C3AED?style=for-the-badge"></a>
   <a href="#editors"><img alt="Editors" src="https://img.shields.io/badge/editors-4-0EA5E9?style=for-the-badge"></a>
-  <a href="Capycut-Code/docs/RESEARCH.md"><img alt="Research" src="https://img.shields.io/badge/research-evidence%20cited-E11D48?style=for-the-badge"></a>
+  <a href="#hackathon-larpathon"><img alt="LARPATHON" src="https://img.shields.io/badge/LARPATHON-2026-E11D48?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="#install"><img alt="Install" src="https://img.shields.io/badge/Get%20started-npx%20skills%20add-111827?style=flat-square"></a>
-  <a href="Capycut-Code/docs/RESEARCH.md"><img alt="Docs" src="https://img.shields.io/badge/docs-RESEARCH.md-6B7280?style=flat-square"></a>
+  <a href="#install"><img alt="Install" src="https://img.shields.io/badge/Get%20started-pnpm%20dev%3Adesktop-111827?style=flat-square"></a>
   <a href="#contributing"><img alt="Issues" src="https://img.shields.io/badge/issues-welcome-6B7280?style=flat-square"></a>
   <a href="https://github.com/Flowthread/CapyCutt"><img alt="Stars" src="https://img.shields.io/github/stars/Flowthread/CapyCutt?style=flat-square&color=6B7280"></a>
 </p>
@@ -102,13 +102,10 @@ flowchart LR
     style A fill:#FEE2E2,stroke:#DC2626,color:#7F1D1D
     style D fill:#DCFCE7,stroke:#16A34A,color:#14532D
     style H fill:#FEE2E2,stroke:#DC2626,color:#7F1D1D
+
 ```
 
 Only the green box is the craft. Everything red is mechanical — and it is what CapyCut removes.
-
-> 📊 **Every figure above is cited, labelled by evidence strength, and where necessary corrected** in
-> **[docs/RESEARCH.md](Capycut-Code/docs/RESEARCH.md)** — including the three claims we could *not* verify and
-> recommend you don't repeat.
 
 ---
 
@@ -129,6 +126,7 @@ A film is a folder with a `film.html`: tracks of clips, styled with CSS.
 <section>
   <audio src="assets/music.mp3" volume="0.6"></audio>
 </section>
+
 ```
 
 Each shot is a web page whose one function, `frame(t)`, draws any moment with anything a browser can
@@ -140,6 +138,7 @@ such as Remotion or HyperFrames is needed.
 window.film = {
   frame(t) { /* draw the complete picture at t seconds */ },
 };
+
 ```
 
 Because the shot is deterministic, the agent can *see its own work*: render a frame, look at it,
@@ -166,12 +165,12 @@ sequenceDiagram
     UI-->>Agent: mark 1 at 6.2s, this region
     Agent->>Shot: surgical fix
     Note over Shot: your overrides<br/>survive the rewrite
+
 ```
 
 **Your changes stay yours.** When you change something inside a shot by hand — text, colour,
 position, size — CapyCut saves it in the clip's `overrides` rather than in the page's code. The agent
-can rewrite the page and your changes still apply. The full format is in
-[SPEC.md](Capycut-Code/packages/openfilm/SPEC.md).
+can rewrite the page and your changes still apply.
 
 ---
 
@@ -179,8 +178,7 @@ can rewrite the page and your changes still apply. The full format is in
 
 Each editor is a different way to work on the same film, and in every one you and the agent work
 together. CapyCut ships four. More official editors are in development — simple enough for anyone to
-pick up, and professional workbenches for those who want them. Editors follow the Community's open
-standard, so anyone can build and share one.
+pick up, and professional workbenches for those who want them.
 
 ```mermaid
 flowchart TB
@@ -201,10 +199,11 @@ flowchart TB
     C -.-> AG
     K -.-> AG
     AG -.->|"edits the same files"| F
+
 ```
 
 | Editor | What it's for | The one thing it does best |
-|---|---|---|
+| --- | --- | --- |
 | **Screening** | Watching the film full size | Click a moment, drag a stretch, or **circle part of the frame** — the agent knows what you're pointing at |
 | **Edit** | A full timeline of clips, text, captions, voice-over and sound | Move, scale and restyle anything inside a shot; export video or hand the timeline to Final Cut Pro, Premiere Pro or DaVinci Resolve |
 | **Canvas** | A board for planning, with notes, images, clips and voices side by side | Generate each with your services, then send them to the timeline **in order** |
@@ -217,10 +216,6 @@ when you move it, alongside CapyCut's free music, sound effects, voices and stic
 
 ## Install
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🖥️ Desktop app
 
 Everything you need comes with it, down to a built-in agent. Works with Claude Code or Codex if you
@@ -230,13 +225,11 @@ already use them.
 cd Capycut-Code
 pnpm install
 pnpm dev:desktop
+
 ```
 
-<sub>Packaging targets macOS (`.dmg`) and Windows (`nsis`). This repository has **no published
-releases yet** — build from source.</sub>
-
-</td>
-<td width="50%" valign="top">
+Packaging targets macOS (`.dmg`) and Windows (`nsis`). This repository has **no published
+releases yet** — build from source.
 
 ### ⌨️ Your own coding agent
 
@@ -244,6 +237,7 @@ Needs **Node 22.2+** and **ffmpeg**.
 
 ```bash
 npx skills add Flowthread/CapyCutt
+
 ```
 
 Then just ask for a film:
@@ -251,12 +245,9 @@ Then just ask for a film:
 > *Make a 20-second launch video for my CLI, with music.*
 
 ```bash
-openfilm doctor    # check what this machine has
-```
+capycut doctor    # check what this machine has
 
-</td>
-</tr>
-</table>
+```
 
 ### From source
 
@@ -268,21 +259,22 @@ pnpm install          # installs deps and builds Studio's editor
 pnpm dev              # Studio, in the browser
 pnpm test             # unit tests
 pnpm typecheck        # TypeScript, both apps
+
 ```
 
 ### The CLI
 
 ```bash
-openfilm open [folder | url]   # make or open a film in Studio
-openfilm look [what] [t|a-b]   # frames, contact sheets, loudness, flash detection
-openfilm render [a-b]          # render to MP4 / WebM / MOV
-openfilm skills                # the ways this project can be made
-openfilm skill add <url>       # add a skill from GitHub
-openfilm doctor                # diagnose this machine
-openfilm update                # newest CapyCut from npm
+capycut open [folder | url]   # make or open a film in Studio
+capycut look [what] [t|a-b]   # frames, contact sheets, loudness, flash detection
+capycut render [a-b]          # render to MP4 / WebM / MOV
+capycut skills                # the ways this project can be made
+capycut skill add <url>       # add a skill from GitHub
+capycut doctor                # diagnose this machine
+
 ```
 
-`openfilm look` is how the agent checks its own work: it renders frames and sheets, measures
+`capycut look` is how the agent checks its own work: it renders frames and sheets, measures
 loudness against a target, and flags white flashes, frames unlike their neighbours, long stills and
 black.
 
@@ -293,8 +285,8 @@ black.
 Most AI video tools are black boxes that hand you a flattened MP4. CapyCut is the opposite by
 construction.
 
-| | One-shot AI generators | Traditional NLE | **CapyCut** |
-|---|---|---|---|
+|  | One-shot AI generators | Traditional NLE | **CapyCut** |
+| --- | --- | --- | --- |
 | **Fixing one wrong line** | Regenerate everything | Re-cut by hand | **Edit the text** |
 | **Learning curve to a title** | Minutes, but no control | 60–400 hours | **Write a web page** |
 | **Pointing at what's wrong** | Describe it in words and hope | Click it | **Circle it** |
@@ -308,7 +300,7 @@ construction.
 From Avid's 2026 survey of American Cinema Editors members — people who edit for a living:
 
 | Finding | Value |
-|---|---|
+| --- | --- |
 | Named repetitive "around the edit" work as their top automation target | **81.7%** |
 | Want AI to compress non-creative hours to reclaim storytelling time | **75.8%** |
 | Say AI must live inside the tools they already use | **67.5%** |
@@ -320,80 +312,35 @@ leaving the craft, keeping media local, and exporting to the tools you already o
 
 ---
 
-## Community
-
-The Community is an open standard for everything you can add to CapyCut, and anyone can build for it.
-
-```mermaid
-flowchart LR
-    P["<b>Plugins</b><br/>new editors<br/>and connectors"] --> CC(("CapyCut<br/>Community"))
-    S["<b>Skills</b><br/>a way of making<br/>a kind of film"] --> CC
-    A["<b>Assets</b><br/>music, SFX, transitions,<br/>stickers, templates"] --> CC
-    X["<b>Examples</b><br/>complete projects<br/>to remix"] --> CC
-    CC --> U(("your<br/>CapyCut"))
-```
-
-Each is a plain folder. Add one from the Community window, or build your own:
-[make a plugin](Capycut-Code/packages/openfilm/plugins/README.md),
-[write a skill](https://github.com/openfilm/community/blob/main/SPEC.md),
-[share assets](https://github.com/openfilm/community/blob/main/assets/CONTRIBUTING.md), or share a
-finished film as an example.
-
----
-
 ## Hackathon: LARPATHON
 
-<details open>
-<summary><b>Schedule, theme fit, rubric mapping and the 6-minute pitch</b></summary>
-
-<br>
-
-### Schedule
+### Schedule (GMT+5)
 
 | Period | Begins | Ends |
-|---|---|---|
-| Submissions | December 22, 11:15 AM GMT+5 | December 22, 5:30 PM GMT+5 |
-| Judging | December 23, 8:30 AM GMT+5 | December 28, 4:30 PM GMT+5 |
-| Winners announced | December 29, 11:30 AM GMT+5 | — |
+| --- | --- | --- |
+| **Submissions** | December 22, 11:15 AM GMT+5 | December 22, 5:30 PM GMT+5 |
+| **Judging** | December 23, 8:30 AM GMT+5 | December 28, 4:30 PM GMT+5 |
+| **Winners announced** | — | December 29, 11:30 AM GMT+5 |
 
-**Theme: "A more efficient way to live"** — confirmed by organiser Steven Xu. It asks for something
-that saves time, reduces friction, or eliminates frustration in everyday life. Not an enterprise
-tool.
+> **Rule:** *Blank GitHub repo, zero slide decks, working demo or nothing.*
 
-| Theme word | CapyCut |
-|---|---|
-| **Saves time** | ~80% of editing time removed by shifting from manual timeline work to review-and-direct |
-| **Reduces friction** | One folder, one format, one agent — no render-farm round trip, no app switching for colour |
-| **Eliminates frustration** | No 60–400 hour curve before your first title; no wiped work when the AI regenerates |
-| **Everyday life** | Runs on a normal laptop; 4K stays on your disk; the desktop app ships with an agent |
+### Judge's Map (LARPATHON Rubric)
 
-> **CapyCut makes the computer do the editing, and the person do the directing.**
+| Criterion | Weight | How CapyCut proves it |
+| --- | --- | --- |
+| **Does It Actually Work?** | **40%** | Real desktop/web editor in `Capycut-Code/`, deterministic `frame(t)` renderer, real `ffmpeg` MP4/XML export — zero mockups |
+| **AI Execution & Craft** | **30%** | Agent inspects its own frames via `capycut look`, fixes mistakes, and preserves human edits via clip-level `overrides` |
+| **Speed & Scope** | **20%** | Open folder standard (`film.html` + `scenes/*.html` + `assets/`), clean MIT-licensed repo, runnable from source |
+| **Demo Clarity** | **10%** | Crisp 90-second screen recording showing prompt → live build → manual edit surviving an AI rewrite |
 
-### Where the 30% and 25% are won
-
-| Criterion | Weight | The move |
-|---|---|---|
-| Functionality / Build Quality | **30%** | Run the real build live. 3-track, 11-clip timeline, built in front of them |
-| Value & Impact | **25%** | Open on the verified pain numbers, close on the theme sentence |
-| User Experience | **20%** | Circle a region on the frame — judges instantly see a non-editor directing |
-| Creativity / Originality | **15%** | "A film is a code repo" is the whole idea, in five words |
-| Presentation | **10%** | Only 10% — a plain video of a working build beats a beautiful video of a broken one |
-| 🦫 Capybara | 0% | A sticker on the Canvas board. Free shout-out |
-
-### 6-minute blueprint
+### 90-second demo blueprint
 
 | Time | Beat | On screen |
-|---|---|---|
-| 0:00 | **Problem** — 91% use video, 8–12 hrs per batch, 60–400 hrs to learn | Stat cards vs. a running timer |
-| 0:45 | **Idea** — a film is a code repo; `film.html` + `frame(t)` | CapyCut beside its own source |
-| 1:30 | **Live co-edit** — agent plans, writes, checks its own frames | Timeline building live |
-| 3:00 | **Point + protected edits** — circle → mark ① → revise → your edit survives | The differentiator |
-| 4:15 | **Canvas, colour, handoff** — plan, grade, export to Resolve | 🦫 on the board |
-| 5:10 | **Payoff** — ~80% of the grind gone, craft intact | Repo card, close |
-
-**Full evidence, per-claim citations, and the corrections list: [docs/RESEARCH.md](Capycut-Code/docs/RESEARCH.md).**
-
-</details>
+| --- | --- | --- |
+| **0:00** | **The Hook** | Prompt: *"Cut a 15-second trailer, on the beat."* |
+| **0:15** | **Live Agent Build** | Agent writes `film.html` & shots, checks frames via `capycut look`, timeline builds live |
+| **0:40** | **Protected Overrides** | Circle a region, change text color/position by hand, rewrite the shot — **manual edit survives** |
+| **1:05** | **Real Output** | Export real MP4 + Premiere/Resolve/FCPXML handoff. Zero slides, working code |
 
 ---
 
@@ -404,6 +351,7 @@ Settings → Developer → Copy report. Security issues: **nahhitsreal@gmail.com
 
 ```bash
 pnpm test && pnpm typecheck     # before you open a PR
+
 ```
 
 ---
